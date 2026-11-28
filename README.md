@@ -42,7 +42,9 @@ maintained in a private GitHub repository.
 Access is available upon approval for recruiters,
 faculty members and authorized reviewers.
 
-[![Request Source Code Access](https://img.shields.io/badge/Request-Source_Code_Access-blue?style=for-the-badge&logo=github)](../../issues/new?title=Source%20Code%20Access%20Request)
+
+[![Request Source Code Access](https://img.shields.io/badge/Request-Source_Code_Access-blue?style=for-the-badge&logo=github)](../../issues/new?title=Source%20Code%20Access%20Request&body=Name%3A%0A%0AOrganization%3A%0A%0AGitHub%20Username%3A%0A%0APurpose%20of%20Access%3A)
+
 
 ### Access Request Guidelines
 
