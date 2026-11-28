@@ -33,15 +33,27 @@ Screenshots will be added shortly.
 
 ## 🔒 Source Code Access
 
-The original implementation is maintained in a
-private GitHub repository.
 
-This public repository is intended for project
-documentation and portfolio demonstration.
+## 🔒 Source Code Access
 
-Recruiters, faculty members and authorized
-reviewers may contact the developer to request
-source code access.
+The complete source code and implementation are
+maintained in a private GitHub repository.
+
+Access is available upon approval for recruiters,
+faculty members and authorized reviewers.
+
+[![Request Source Code Access](https://img.shields.io/badge/Request-Source_Code_Access-blue?style=for-the-badge&logo=github)](../../issues/new?title=Source%20Code%20Access%20Request)
+
+### Access Request Guidelines
+
+Please provide:
+- Name
+- Organization
+- Purpose of access
+- GitHub username
+
+All requests are subject to developer approval.
+
 
 
 
